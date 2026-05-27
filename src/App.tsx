@@ -1,11 +1,9 @@
-import React from 'react'
+import Home from './pages/Home';
 
-const App = () => {
+function App() {
   return (
-    <div className='text-3xl font-bold underline'>
-      youtube
-    </div>
-  )
+    <Home />
+  );
 }
 
-export default App
+export default App;

@@ -1,1 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap');
 @import "tailwindcss";
+
+@theme {
+  --color-andtube-velvet: #9F3D44;
+  --color-andtube-glossy: #C75C6C;
+  --color-andtube-wine: #B76E79;
+  --color-andtube-crimson: #D16A72;
+  --color-andtube-blush: #E6A4A4;
+  --color-andtube-cream: #F6EEE9;
+  --color-andtube-pearl: #F4E7E1;
+  --color-andtube-burgundy: #7F3B46;
+
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Clash Display", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[#09090b] text-zinc-100 font-sans antialiased;
+    background-image: radial-gradient(circle at top, rgba(127, 59, 70, 0.08) 0%, transparent 40%);
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-zinc-900/40 backdrop-blur-xl border border-white/5;
+  }
+  .glass-panel-hover {
+    @apply hover:bg-zinc-800/60 hover:border-andtube-glossy/20 hover:shadow-[0_0_30px_rgba(199,92,108,0.15)] transition-all duration-300;
+  }
+  .text-glow {
+    text-shadow: 0 0 20px rgba(199, 92, 108, 0.6);
+  }
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(199, 92, 108, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(199, 92, 108, 0.7);
+}
+
+/* Remove scrollbar for specific class */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
